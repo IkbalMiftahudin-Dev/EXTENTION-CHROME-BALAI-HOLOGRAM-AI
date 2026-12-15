@@ -1,0 +1,8 @@
+# Ignore XAMPP PHP/MySQL files when deploying to Vercel
+.env
+.env.example
+index.php
+api/*.php
+config/
+database/
+assets/
